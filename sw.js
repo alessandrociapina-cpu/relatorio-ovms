@@ -1,19 +1,19 @@
-const CACHE_NAME = 'ovms-app-v63';
+const CACHE_NAME = 'ovms-app-v64';
 
 // Apenas recursos locais no cache de instalação — CDNs externos não bloqueiam o SW se falharem
 const localUrlsToCache = [
   './',
   './index.html',
   './documentacao.html',
-  './style.css?v=63',
-  './utils.js?v=63',
-  './domUtils.js?v=63',
-  './modules/storage.js?v=63',
-  './modules/gps.js?v=63',
-  './formHandler.js?v=63',
-  './galleryManager.js?v=63',
-  './reportGenerator.js?v=63',
-  './script.js?v=63',
+  './style.css?v=64',
+  './utils.js?v=64',
+  './domUtils.js?v=64',
+  './modules/storage.js?v=64',
+  './modules/gps.js?v=64',
+  './formHandler.js?v=64',
+  './galleryManager.js?v=64',
+  './reportGenerator.js?v=64',
+  './script.js?v=64',
   './manifest.json',
   './sabesp-logo.png',
 ];

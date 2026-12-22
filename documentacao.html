@@ -245,9 +245,17 @@
           substituindo o <code>outline: none</code> que prejudicava a navegação por teclado.
         </li>
         <li>
-          <strong>v63 (Atual):</strong> <strong>Seleção múltipla na galeria:</strong> cada foto
-          ganhou uma caixa de seleção e uma barra de ações em lote (Todas, Desmarcar, Início, Subir,
-          Descer, Fim, Excluir) — as selecionadas se movem juntas mantendo a ordem entre si.
+          <strong>v64 (Atual):</strong> O endereço (URL) do app deixou de ser impresso pelo
+          navegador no rodapé das páginas, mesmo com "Cabeçalhos e rodapés" marcado: a regra
+          <code>@page</code> define conteúdo próprio na margem inferior
+          (<code>@bottom-right</code>), o que substitui o rodapé automático e imprime "Página X de
+          Y". Requer Chrome/Edge 131 ou superior.
+          <strong>252 testes em 8 suites.</strong>
+        </li>
+        <li>
+          <strong>v63:</strong> <strong>Seleção múltipla na galeria:</strong> cada foto ganhou uma
+          caixa de seleção e uma barra de ações em lote (Todas, Desmarcar, Início, Subir, Descer,
+          Fim, Excluir) — as selecionadas se movem juntas mantendo a ordem entre si.
           <strong>Metadados:</strong> a opção "Exibir Data, Hora e Coordenadas GPS" passa a vir
           desmarcada. Constatado que o Android zera o GPS de qualquer foto entregue ao navegador
           (galeria ou gerenciador de arquivos), sem forma de contornar pela web; o botão "📁

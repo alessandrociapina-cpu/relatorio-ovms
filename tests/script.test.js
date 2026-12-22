@@ -212,3 +212,14 @@ describe('index.html — padrões do formulário', () => {
     expect(input.getAttribute('accept')).toBe('image/*');
   });
 });
+
+// ---------------------------------------------------------------------------
+describe('style.css — impressão', () => {
+  test('@page define rodapé próprio para o navegador não imprimir a URL do app', () => {
+    const css = require('fs').readFileSync(
+      require('path').join(__dirname, '..', 'style.css'),
+      'utf8'
+    );
+    expect(css).toMatch(/@page\s*{[^}]*@bottom-right\s*{[^}]*content:[^;]*counter\(page\)/);
+  });
+});

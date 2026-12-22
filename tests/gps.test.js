@@ -1,3 +1,6 @@
+/**
+ * @jest-environment jsdom
+ */
 'use strict';
 
 // Carrega dmsParaDecimal e aplicarRefGps de utils.js como globais
